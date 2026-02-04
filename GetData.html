@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+< xmlns:th="http://WWW.thymeleaf.org">
+<head>
+<title>GFG-REST-TEMPLATE</title>	
+<style>
+	h1
+	{
+		color: brown;
+	}
+	p
+	{
+	width: 500px;	
+	}
+</style>
+</head>
+<body>
+	
+	<h1>Hello Raji</h1>
+	
+	<h1 th:text="${user.userName}">Replaceable</h1>
+	<h1 th:text="${user.userdata}">Replaceable Text</h1><br/>
+	
+	<form method="post" th:object="${model}">
+		<label for="userName">Type USERNAME : </label><br/>
+		<input text="text" th:feild="*{userName}"><br/>
+		
+		<label for="data">Type DATA : </label><br/>
+				<input text="text" th:feild="*{data}"><br/>
+				
+				<input type="submit" value="Sumbit">
+	</form>
+	
+	<p th:text="${headers}"></p>
+</body>
+</html>
